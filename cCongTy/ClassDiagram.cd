@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CongTy">
+    <Position X="0.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>gAAAEAAAAAAAAAAAAAAAAAAAAAAAAAIAEACAAAAAQAA=</HashCode>
+      <FileName>CongTy.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="nv" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="NhanVien">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gEAAEAAAAAAAAAARAIAAAACAAAQAAIAAABQBAAAgAAg=</HashCode>
+      <FileName>NhanVien.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NVBienChe">
+    <Position X="2.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>wAIAEAAAAABAAgAAAAEAEBACACAAAAAAIBAAAAAABAA=</HashCode>
+      <FileName>NVBienChe.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NVHopDong">
+    <Position X="5.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>wAAAMhAAAAFAEAAAABAAAQADAAAAAAAAABAAAwAABAA=</HashCode>
+      <FileName>NVHopDong.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
